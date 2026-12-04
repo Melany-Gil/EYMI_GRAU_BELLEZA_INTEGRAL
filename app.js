@@ -2,7 +2,7 @@ const PHONE = '573104996083';
 const $ = s => document.querySelector(s);
 const toggle = $('.menu-toggle'), nav = $('#navigation');
 
-// Menú móvil
+
 function closeMenu() {
   nav.classList.remove('open');
   toggle.setAttribute('aria-expanded', 'false');
@@ -24,7 +24,7 @@ document.querySelectorAll('[data-wa]').forEach(a => {
   a.target = '_blank'; a.rel = 'noopener noreferrer';
 });
 
-// Selector de servicios -> mensaje de WhatsApp
+
 const chips = [...document.querySelectorAll('.chips input')];
 const name = $('#name'), note = $('#note'), bubble = $('#bubble');
 const send = $('#send'), count = $('#count'), bar = $('#bar'), barCount = $('#bar-count');
